@@ -1,0 +1,10 @@
+name: ara3810
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Caption Checker — accessibility evaluator for captions & transcripts with a local checklist and exportable report (ARA 3810, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3810:
+    main: src/main.cr
