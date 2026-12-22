@@ -1,0 +1,33 @@
+{
+ "n": 3810,
+ "name": "Caption Checker",
+ "function": "accessibility evaluator for captions & transcripts with a local checklist and exportable report",
+ "palette": "#4ade80",
+ "layout": "split",
+ "port": 38100,
+ "defaults": [
+  24.0,
+  16.0,
+  5.0,
+  17.0
+ ],
+ "result": [
+  66.67,
+  8.0,
+  136.0,
+  62.5
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M44 34 H102 M44 60 H102 M44 86 H102\" stroke=\"#4ade80\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M16 34 l7 7 l12 -14 M16 60 l7 7 l12 -14\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"24\" cy=\"86\" r=\"7\" fill=\"#4ade80\"/></svg>"
+}
